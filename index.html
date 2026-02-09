@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Siya ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    padding: 30px 20px 60px;
+    max-width: 500px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.photo-box img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    margin: 25px 0;
+}
+
+.heart {
+    font-size: 40px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.btn {
+    background: white;
+    color: #ff4d6d;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.final {
+    display: none;
+    margin-top: 30px;
+    font-size: 1.4em;
+}
+
+/* Floating hearts & roses */
+.fall {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Hey Siya 💖</h1>
+
+    <p>
+        From the moment you came into my life,  
+        everything started feeling a little more beautiful.
+    </p>
+
+    <div class="photo-box">
+        <!-- PHOTO ALREADY EMBEDDED -->
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..." alt="Siya">
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        Siya, you make me smile without trying,  
+        and you mean more to me than you know.
+    </p>
+
+    <button class="btn" onclick="showProposal()">Click for something special 💌</button>
+
+    <div class="final" id="finalMessage">
+        🌹 Siya, will you be my Valentine? 🌹  
+        <br><br>
+        ❤️ Always yours ❤️
+    </div>
+</div>
+
+<script>
+function showProposal() {
+    document.getElementById("finalMessage").style.display = "block";
+}
+
+// Floating hearts & roses
+const symbols = ["❤️", "🌹", "💖", "💕"];
+
+setInterval(() => {
+    const fall = document.createElement("div");
+    fall.className = "fall";
+    fall.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+    fall.style.left = Math.random() * 100 + "vw";
+    fall.style.animationDuration = (4 + Math.random() * 3) + "s";
+    fall.style.fontSize = (18 + Math.random() * 20) + "px";
+    document.body.appendChild(fall);
+
+    setTimeout(() => {
+        fall.remove();
+    }, 7000);
+}, 300);
+</script>
+
+</body>
+</html>     <div>✈️</div>
+    </div>
+
+    <!-- Caption -->
+    <div class="caption">
+        <b>vasu</b>  
+        okay but this reel is just for you 🥺  
+        <br>
+        you make my days cuter without even trying.  
+        <br><br>
+        💌 <b>Sia, will you be my Valentine?</b>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">Yes 💖</button>
+        <button class="no" onmouseover="moveNo(this)">No 🙈</button>
+    </div>
+
+    <!-- Result -->
+    <div class="result" id="result">
+        yayyy 🥰💞  
+        <br><br>
+        this just became my favorite reel ever  
+        <br>
+        — yours, <b>Vasu</b> ❤️
+    </div>
+
+</div>
+
+<script>
+function sayYes() {
+    document.getElementById("result").style.display = "block";
+
+    for (let i = 0; i < 20; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 4000);
+    }
+}
+
+function moveNo(btn) {
+    btn.style.transform =
+        `translate(${Math.random()*120-60}px, ${Math.random()*120-60}px)`;
+}
+</script>
+
+</body>
+</html>
